@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Amit
 
-<!--
-**sitrukamit-robotics/sitrukamit-robotics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical engineering student at San Diego Miramar College, transferring to UC San Diego. I'm aiming for robotics and automotive engineering. Right now I'm working on legged robots, embedded systems and simulation (ROS 2 / Gazebo).
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Hexapod**: 18-servo walking robot I designed, 3D-printed and programmed (ESP32, inverse kinematics, ESP-NOW remote)
+- **PlantSense**: DIY IoT plant monitor + companion app
+- **Dink**: pickleball pickup-game finder app (React Native + Firebase)
+
+### Tools
+
+Fusion 360 · C++ / Arduino · ESP32 · React Native · Firebase · 3D printing
